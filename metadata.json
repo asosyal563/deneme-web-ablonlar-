@@ -1,0 +1,6 @@
+{
+  "name": "Hurdacı Hüseyin",
+  "description": "Antalya geneli ve Kundu çıkışlı yerinde hurda alımı, dijital kantar tartımı, otel ve şantiye sökümü ile anında nakit veya EFT ödeme hizmeti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
